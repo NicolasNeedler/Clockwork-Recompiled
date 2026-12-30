@@ -1,0 +1,1 @@
+/* No desktop settings in this host. */
