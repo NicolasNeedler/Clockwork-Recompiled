@@ -1,0 +1,34 @@
+Clockwork Recompiled / Windows x64, 1.0 RC2
+
+The launcher is built with Windows .NET Framework csc.exe using Launcher.cs,
+target winexe, platform x64, optimized, referencing System.Drawing,
+System.Windows.Forms and System.IO.Compression.FileSystem.
+Add Language.exe is the same executable under a second name.
+
+Tools.zip is an offline subset for local builds. It contains the generic
+compiler, runtime source, host source and configuration. It contains no
+cartridge image or precompiled game. The launcher checks its SHA-256.
+The game combines local AOT code with interpreter fallback, emulated
+hardware and SDL2. Private code and sound effects are prepared on the PC.
+
+SNESRecomp v0.3.0-alpha, Matthew Stanley, PolyForm Noncommercial 1.0.0.
+https://github.com/RetroPortingToolKit/snesrecomp/releases/tag/v0.3.0-alpha
+See SNESRecomp-LICENSE and SNESRecomp-THIRD_PARTY_ATTRIBUTION.md.
+The CLI is a subset of the official Windows x86_64 distribution.
+Game-independent glue is configured from the templates at d81c43ea28d3e49db8caa01449f7474effde25ee.
+Clockwork modifies PPU replay and display handling in host/ct_ppu.c.
+Bundled Python runtime and support modules are part of the CLI.
+See Python, Expat, PyInstaller and Setuptools notices.
+OpenSSL 3, OpenSSL Project, Apache 2.0. The native analyzer includes
+Rust dependencies listed in recompiler-rs/Cargo.lock. Apache 2.0 terms
+are in OpenSSL-LICENSE.txt. See also the framework attribution file.
+
+LLVM-MinGW UCRT x64 20261215, Clang and LLD 23.1.8.
+https://github.com/mstorsjo/llvm-mingw
+Subset of compiler binaries, headers, libraries and runtime.
+See LLVM and LLVM-MinGW notices and MinGW-w64 COPYING files.
+
+SDL2 2.32.10 x86_64 MinGW headers, import library and DLL.
+https://github.com/libsdl-org/SDL/releases/tag/release-2.32.10
+See SDL2-LICENSE.txt. Game and translation rights remain with their owners.
+Third-party licenses cover their respective components only.
