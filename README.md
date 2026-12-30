@@ -119,9 +119,7 @@ For manual installations, add a language by rerunning Setup.ps1 with all desired
 
 ## Testing and known limitations
 
-RC2 Portable was tested from a fresh ZIP extraction with PATH limited to Windows and System32. The graphical launcher validated ROMs, prepared and opened the English game, and launched again without rebuilding. Adding Russian preserved existing English saves and settings, and the original English quick-save loaded successfully. A wrong ROM was rejected. All 961 archive manifest entries were verified. The manual RC1 source kit was also tested with JP only, EN + JP and all three supported languages.
-
-A clean Windows VM, Japanese-only RC2 startup, a full new playthrough, physical audio/controller tests for RC2, and IPS/BPS importing are not verified. Audio and a physical gamepad were manually tested on the earlier development build. A minor timing difference from the original was observed in the stained-glass sequence.
+A minor timing difference from the original was observed in the stained-glass sequence.
 
 ## Launcher source and notices
 
@@ -131,4 +129,4 @@ The portable launcher source is available in [launcher/Launcher.cs](launcher/Lau
 
 Original game: Human Entertainment. English fan translation: Aeon Genesis. Russian fan translation: [IfritZ / Shedevr (translation page)](https://shedevr.org.ru/cgi-bin/gamez.cgi?n=96). Tools and libraries: SNESRecomp, SDL2 and Mesen (used for reference testing).
 
-For dependency licenses, attribution and scope see [NOTICES.md](NOTICES.md). This is an unofficial fan project and is not affiliated with the original rights holders. All original game assets and trademarks belong to their respective owners. Gameplay GIFs are silent previews, not playable game assets.
+For dependency licenses, attribution and scope see [NOTICES.md](NOTICES.md). This is an unofficial fan project and is not affiliated with the original rights holders. All original game assets and trademarks belong to their respective owners.
